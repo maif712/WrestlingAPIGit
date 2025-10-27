@@ -1,0 +1,6 @@
+@WrestlingAPIGit_HostAddress = http://localhost:5029
+
+GET {{WrestlingAPIGit_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
